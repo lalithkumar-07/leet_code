@@ -1,0 +1,10 @@
+class Solution:
+    def firstMatchingIndex(self, s: str) -> int:
+        l=[]
+        for i in range(len(s)):
+            if s[i]==s[len(s)-i-1]:
+                l.append(i)
+        if l:
+            return min(l)
+        else:
+            return -1
