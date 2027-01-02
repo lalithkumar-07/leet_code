@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0196-delete-duplicate-emails](https://github.com/lalithkumar-07/leet_code/tree/master/0196-delete-duplicate-emails) |
+| [0596-classes-with-at-least-5-students](https://github.com/lalithkumar-07/leet_code/tree/master/0596-classes-with-at-least-5-students) |
 | [0610-triangle-judgement](https://github.com/lalithkumar-07/leet_code/tree/master/0610-triangle-judgement) |
 ## Graph Theory
 |  |
