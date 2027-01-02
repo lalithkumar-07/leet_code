@@ -17,5 +17,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0504-base-7](https://github.com/lalithkumar-07/leet_code/tree/master/0504-base-7) |
 | [1796-second-largest-digit-in-a-string](https://github.com/lalithkumar-07/leet_code/tree/master/1796-second-largest-digit-in-a-string) |
+## Math
+|  |
+| ------- |
+| [0504-base-7](https://github.com/lalithkumar-07/leet_code/tree/master/0504-base-7) |
 <!---LeetCode Topics End-->
